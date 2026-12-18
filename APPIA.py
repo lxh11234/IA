@@ -199,9 +199,9 @@ col1, col2 = st.columns([1.1, 1.2])
 with col1:
     st.subheader("Input Features")
 
-    PCS = st.number_input("PCS", min_value=0.0, max_value=120.0, value=32.0, step=0.1)
-    Amount_of_bleeding = st.number_input("Amount_of_bleeding", min_value=0.0, max_value=3000.0, value=50.0, step=1.0)
-    Pre_NRS = st.number_input("Pre_NRS", min_value=0.0, max_value=100.0, value=3.0, step=0.1)
+    PCS = st.number_input("PCS", min_value=0, max_value=120, value=32, step=1)
+    Amount_of_bleeding = st.number_input("Amount_of_bleeding", min_value=0, max_value=3000, value=50, step=1)
+    Pre_NRS = st.number_input("Pre_NRS", min_value=0, max_value=100, value=3, step=1)
     Duration_of_surgery = st.number_input("Duration_of_surgery", min_value=0.0, max_value=100.0, value=1.0, step=0.1)
 
     neurovascular_injury = st.selectbox(
